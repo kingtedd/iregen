@@ -37,6 +37,9 @@ test_*.php
 /build/
 /dist/
 
+# Vite cache
+.vite/
+
 # Composer
 composer.phar
 
