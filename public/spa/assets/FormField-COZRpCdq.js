@@ -1,0 +1,1 @@
+import{o as t,c as l,t as o,g as s,M as r}from"./app.js";const n={key:0,class:"block text-sm font-medium text-gray-600 mb-1.5"},i={__name:"FormField",props:{label:String},setup(e){return(a,c)=>(t(),l("div",null,[e.label?(t(),l("label",n,o(e.label),1)):s("",!0),r(a.$slots,"default")]))}};export{i as _};

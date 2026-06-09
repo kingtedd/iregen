@@ -1,0 +1,333 @@
+{
+  "_ConfirmDialog-CECTUTws.js": {
+    "file": "assets/ConfirmDialog-CECTUTws.js",
+    "name": "ConfirmDialog",
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "_FormField-CNh3SaPg.js": {
+    "file": "assets/FormField-CNh3SaPg.js",
+    "name": "FormField",
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "_Modal-CvBXT4LG.js": {
+    "file": "assets/Modal-CvBXT4LG.js",
+    "name": "Modal",
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "_index-ZfzLkbI_.js": {
+    "file": "assets/index-ZfzLkbI_.js",
+    "name": "index",
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-CR_CHSD9.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-BbPO6lAD.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/views/auth/LoginView.vue",
+      "resources/js/components/layout/AppLayout.vue",
+      "resources/js/views/dashboard/DashboardView.vue",
+      "resources/js/views/users/UsersView.vue",
+      "resources/js/views/roles/RolesView.vue",
+      "resources/js/views/data-sources/DataSourcesView.vue",
+      "resources/js/views/api-definitions/ApiDefinitionsView.vue",
+      "resources/js/views/flows/FlowOrchestrationsView.vue",
+      "resources/js/views/flows/FlowTemplatesListView.vue",
+      "resources/js/views/data-manipulations/DataManipulationsView.vue",
+      "resources/js/views/data-analyses/DataAnalysesView.vue",
+      "resources/js/views/table-views/TableViewsView.vue",
+      "resources/js/views/reports/ReportTemplatesView.vue",
+      "resources/js/views/reports/ReportJobsView.vue",
+      "resources/js/views/notifications/NotificationsView.vue",
+      "resources/js/views/tenants/TenantsView.vue",
+      "resources/js/views/menus/MenusView.vue",
+      "resources/js/views/modules/ModulesView.vue",
+      "resources/js/views/settings/SettingsView.vue"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/components/layout/AppLayout.vue": {
+    "file": "assets/AppLayout-BD9TwUHD.js",
+    "name": "AppLayout",
+    "src": "resources/js/components/layout/AppLayout.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ],
+    "css": [
+      "assets/AppLayout-CgYg1gYu.css",
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/api-definitions/ApiDefinitionsView.vue": {
+    "file": "assets/ApiDefinitionsView-B8JcxjME.js",
+    "name": "ApiDefinitionsView",
+    "src": "resources/js/views/api-definitions/ApiDefinitionsView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_FormField-CNh3SaPg.js",
+      "_ConfirmDialog-CECTUTws.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/auth/LoginView.vue": {
+    "file": "assets/LoginView-DuMF-h0m.js",
+    "name": "LoginView",
+    "src": "resources/js/views/auth/LoginView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ],
+    "css": [
+      "assets/LoginView-DKCb_Y6I.css",
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/dashboard/DashboardView.vue": {
+    "file": "assets/DashboardView-DgVS_Ku0.js",
+    "name": "DashboardView",
+    "src": "resources/js/views/dashboard/DashboardView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ],
+    "css": [
+      "assets/DashboardView-CLVui2VB.css",
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/data-analyses/DataAnalysesView.vue": {
+    "file": "assets/DataAnalysesView-CfvX9zdw.js",
+    "name": "DataAnalysesView",
+    "src": "resources/js/views/data-analyses/DataAnalysesView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_Modal-CvBXT4LG.js",
+      "_FormField-CNh3SaPg.js",
+      "_ConfirmDialog-CECTUTws.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/data-manipulations/DataManipulationsView.vue": {
+    "file": "assets/DataManipulationsView-DGJpvCGG.js",
+    "name": "DataManipulationsView",
+    "src": "resources/js/views/data-manipulations/DataManipulationsView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_Modal-CvBXT4LG.js",
+      "_ConfirmDialog-CECTUTws.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/data-sources/DataSourcesView.vue": {
+    "file": "assets/DataSourcesView-Y8nc6By1.js",
+    "name": "DataSourcesView",
+    "src": "resources/js/views/data-sources/DataSourcesView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_Modal-CvBXT4LG.js",
+      "_FormField-CNh3SaPg.js",
+      "_ConfirmDialog-CECTUTws.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/flows/FlowOrchestrationsView.vue": {
+    "file": "assets/FlowOrchestrationsView-CJs3iDDO.js",
+    "name": "FlowOrchestrationsView",
+    "src": "resources/js/views/flows/FlowOrchestrationsView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ],
+    "css": [
+      "assets/FlowOrchestrationsView-ykkL0OPh.css",
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/flows/FlowTemplatesListView.vue": {
+    "file": "assets/FlowTemplatesListView-LDep9k7F.js",
+    "name": "FlowTemplatesListView",
+    "src": "resources/js/views/flows/FlowTemplatesListView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/menus/MenusView.vue": {
+    "file": "assets/MenusView-M4iGHJTc.js",
+    "name": "MenusView",
+    "src": "resources/js/views/menus/MenusView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_Modal-CvBXT4LG.js",
+      "_FormField-CNh3SaPg.js",
+      "_ConfirmDialog-CECTUTws.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/modules/ModulesView.vue": {
+    "file": "assets/ModulesView-B9llUCIk.js",
+    "name": "ModulesView",
+    "src": "resources/js/views/modules/ModulesView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_Modal-CvBXT4LG.js",
+      "_FormField-CNh3SaPg.js",
+      "_ConfirmDialog-CECTUTws.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/notifications/NotificationsView.vue": {
+    "file": "assets/NotificationsView-Drt1vQAN.js",
+    "name": "NotificationsView",
+    "src": "resources/js/views/notifications/NotificationsView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/reports/ReportJobsView.vue": {
+    "file": "assets/ReportJobsView-CJUPt8kE.js",
+    "name": "ReportJobsView",
+    "src": "resources/js/views/reports/ReportJobsView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/reports/ReportTemplatesView.vue": {
+    "file": "assets/ReportTemplatesView-KxIe8Way.js",
+    "name": "ReportTemplatesView",
+    "src": "resources/js/views/reports/ReportTemplatesView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ],
+    "css": [
+      "assets/ReportTemplatesView-Ddlvh2bd.css",
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/roles/RolesView.vue": {
+    "file": "assets/RolesView-BYiSH_IQ.js",
+    "name": "RolesView",
+    "src": "resources/js/views/roles/RolesView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_Modal-CvBXT4LG.js",
+      "_FormField-CNh3SaPg.js",
+      "_ConfirmDialog-CECTUTws.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/settings/SettingsView.vue": {
+    "file": "assets/SettingsView-BdC1DQST.js",
+    "name": "SettingsView",
+    "src": "resources/js/views/settings/SettingsView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_FormField-CNh3SaPg.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/table-views/TableViewsView.vue": {
+    "file": "assets/TableViewsView-Bbd_Ju88.js",
+    "name": "TableViewsView",
+    "src": "resources/js/views/table-views/TableViewsView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_Modal-CvBXT4LG.js",
+      "_FormField-CNh3SaPg.js",
+      "_ConfirmDialog-CECTUTws.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/tenants/TenantsView.vue": {
+    "file": "assets/TenantsView-DOGKQqkS.js",
+    "name": "TenantsView",
+    "src": "resources/js/views/tenants/TenantsView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_Modal-CvBXT4LG.js",
+      "_FormField-CNh3SaPg.js",
+      "_ConfirmDialog-CECTUTws.js",
+      "_index-ZfzLkbI_.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  },
+  "resources/js/views/users/UsersView.vue": {
+    "file": "assets/UsersView-2MRkiZwj.js",
+    "name": "UsersView",
+    "src": "resources/js/views/users/UsersView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_Modal-CvBXT4LG.js",
+      "_FormField-CNh3SaPg.js",
+      "_ConfirmDialog-CECTUTws.js",
+      "_index-ZfzLkbI_.js"
+    ],
+    "css": [
+      "assets/app-CR_CHSD9.css"
+    ]
+  }
+}
